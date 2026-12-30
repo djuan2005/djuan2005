@@ -1,4 +1,4 @@
-## Hi there 👋
+Using this platform currently mainly for acquiring what's needed for projects and documentation
 
 ### My IT Portfolio
 [View My IT Portfolio](https://github.com/djuan2005/IT-Portfolio)
